@@ -2,7 +2,7 @@
 // e le assegno il valore "piove".
 // Può contenere anche "nuvoloso" o altri valori.
 
-let meteo = "piove"; // può essere "nuvoloso", "piove" o altro
+let meteo = "piove"; 
 
 // Controllo se il valore della variabile meteo è esattamente "nuvoloso"
 
