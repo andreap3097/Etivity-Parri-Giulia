@@ -8,19 +8,18 @@ let meteo = "piove";
 
 if (meteo === "nuvoloso") {
 
-    // Se la condizione è vera, stampo questo messaggio nella console
+    // Se la condizione è vera, invio  messaggio "Porta l’ombrello con te"
     console.log("Porta l’ombrello con te");
 
-    // Se la prima condizione è falsa, controllo se meteo è "piove"
-    // essendo meteo impostata a "piove" la condizione si verifica e uscirà il messaggio "Apri l' ombrello"
-    
+    // Se la prima condizione è falsa, controllo se meteo è uguale a "piove"
+      
 } else if (meteo === "piove") {
+    // essendo meteo impostata a "piove" la condizione si verifica e uscirà il messaggio "Apri l' ombrello"
     console.log("Apri l’ombrello");
 
     // Se nessuna delle condizioni precedenti è vera viene eseguito questo ultimo blocco
 } else {
     
-        // Eseguo questo blocco di codice
-    console.log("Lascia l’ombrello a casa");
+       console.log("Lascia l’ombrello a casa");
 }
 
